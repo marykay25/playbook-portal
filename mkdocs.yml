@@ -1,0 +1,23 @@
+site_name: Fictional CloudOps Playbook Portal
+site_description: Central portal for fictional service playbooks
+site_url: https://YOUR_STORAGE_STATIC_SITE_URL/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.action.edit
+
+plugins:
+  - search
+
+nav:
+  - Home: index.md
+  - Playbooks:
+      - Payments API:
+          - High Error Rate: playbooks/fictional-payments-api/high-error-rate.md
+      - Identity API:
+          - Login Failures: playbooks/fictional-identity-api/high-error-rate.md
